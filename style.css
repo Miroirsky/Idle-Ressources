@@ -1,0 +1,60 @@
+.inventory {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.marketplace {
+    display: none;
+}
+
+.upgrades {
+    grid-template-columns: repeat(1, 2em);
+    top: 50%;
+    display: none;
+    gap: 0.5em;
+    grid-auto-rows: 2em;
+}
+
+.crafting {
+    grid-template-columns: repeat(1, 2em);
+    top: 50%;
+    display: none;
+    gap: 0.5em;
+    grid-auto-rows: 2em;
+}
+
+button {
+    background-color: white;
+    font-size: 2.5em;
+    border-radius: 1em;
+    border: 0.2em solid;
+}
+
+.sell {
+    width: 25%;
+}
+
+.ressource {
+    font-size: 2em;
+    margin: 0.2em;
+    border-radius: 1em;
+    border: 0.2em solid;
+    text-align: center;
+    width: 20%;
+}
+
+.wood {
+    background-color: rgba(186, 113, 24, 0.5);
+    border-color: rgb(186, 113, 24);
+}
+
+.log {
+    background-color: rgba(128, 70, 0, 0.5);
+    border-color: rgb(128, 70, 0);
+}
+
+.money {
+    background-color: rgba(2, 115, 0, 0.5);
+    border-color: rgb(2, 115, 0);
+}

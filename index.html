@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idle Ressources</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="code.js"></script>
+</head>
+
+<body>
+    <div class="content">
+        <div class="menu">
+            <div class="main">
+                <button class="log" id="chop">Chop Log</button>
+                <button class="money" id="visit">Visit Marketplace</button>
+                <button class="money" id="visit-upgrades">Visit Upgrades</button>
+                <button id="visit-crafting">Visit Crafting</button>
+            </div>
+
+            <div class="marketplace">
+                <div class="sell-logs">
+                    <button class="sell log" id="sell-log-1">Sell 1 Log</button>
+                    <button class="sell log" id="sell-log-10">Sell 10 Log</button>
+                    <button class="sell log" id="sell-log-all">Sell All Logs</button>
+                    
+                    <button class="sell wood" id="sell-wood-1">Sell 1 Wood</button>
+                    <button class="sell wood" id="sell-wood-10">Sell 10 Wood</button>
+                    <button class="sell wood" id="sell-wood-all">Sell All Wood</button>
+
+                    <button class="return">Return</button>
+                </div>
+            </div>
+            
+            <div class="upgrades">
+                <button class="log" id="auto-chopper">Buy 1 Auto Chopper for $100</button>
+                <button class="return">Return</button>
+            </div>
+            
+            <div class="crafting">
+                <button class="wood" id="craft-wood-1">Craft 1 Wood for 5 Logs</button>
+                <button class="wood" id="craft-wood-10">Craft 10 Wood for 50 Logs</button>
+                <button class="wood" id="craft-wood-all">Craft Max Wood for 5 Logs</button>
+                <button class="return">Return</button>
+            </div>
+        </div>
+
+        <div class="inventory">
+            <p class="ressource money" id="money">Money: 0$</p>
+            <p class="ressource log" id="log">Logs: 0</p>
+            <p class="ressource wood" id="wood">Wood: 0</p>
+        </div>
+    </div>
+</body>
+</html>
